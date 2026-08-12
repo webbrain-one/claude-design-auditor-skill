@@ -1,10 +1,12 @@
+
+
 [🇰🇷 한국어 버전 →](./README_KR.md)
 
 # 🎨 Design Auditor — Claude Skill
 
 A Claude skill that audits designs against **19 professional design categories** — built for developers, non-designers, and anyone who wants expert design validation without needing to know the rules themselves.
 
-Works with **Figma files** (via Figma MCP), **code** (HTML/CSS/React/Vue), **screenshots**, **wireframes**, and written descriptions. Supports **English and Korean**.
+Works with **Figma files** (via Figma MCP), **code** (HTML/CSS/React/Vue), **screenshots**, **wireframes**, **live URLs**, **GitHub links**, and written descriptions. Supports **English and Korean**.
 
 Compatible with **Claude**, **Manus**, and other agents that support SKILL.md-based skills.
 
